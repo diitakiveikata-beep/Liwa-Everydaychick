@@ -1,0 +1,236 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>LIWA – Everyday Chic | Girly Essentials Fiji</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ─── HEADER ─── -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+    <span style="
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 2.8rem;
+        font-weight: 700;
+        font-style: italic;
+        color: #C43670;
+        letter-spacing: 0.02em;
+        line-height: 1;
+        text-transform: lowercase;
+    ">liwa</span>
+    <span style="
+        font-family: 'Garet', sans-serif;
+        font-size: 0.7rem;
+        font-weight: 400;
+        color: #9e6478;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        display: block;
+        margin-top: -4px;
+    ">Everyday Chic</span>
+</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#mission">Our Story</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" id="cartIconBtn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ═══════════════════════════════
+         HERO SLIDESHOW SECTION
+    ════════════════════════════════ -->
+    <section class="hero" id="home">
+
+        <div class="hero-slideshow">
+
+            <!-- SLIDE 1 -->
+            <!-- SLIDE 1 -->
+<div class="hero-slide active">
+    <img src="images/add.png" alt="LIWA Tote Bag" />
+    <div class="slide-overlay"></div>
+    <div class="slide-caption">
+        <span class="slide-tag">NEW DROP ✨</span>
+        <h2>LIWA Everyday Chic Tote</h2>
+        <p>Carry your style everywhere — our signature floral tote bag</p>
+    </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="hero-slide">
+    <img src="images/add1.png" alt="LIWA Lip Gloss" />
+    <div class="slide-overlay"></div>
+    <div class="slide-caption">
+        <span class="slide-tag">BESTSELLER 💋</span>
+        <h2>LIWA Lip Gloss</h2>
+        <p>Hydrating, glossy & irresistible — strawberry, vanilla & berry flavours</p>
+    </div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="hero-slide">
+    <img src="images/add2.png" alt="LIWA Tote Bundle" />
+    <div class="slide-overlay"></div>
+    <div class="slide-caption">
+        <span class="slide-tag">BUNDLE DEAL 🎀</span>
+        <h2>The Complete LIWA Bundle</h2>
+        <p>Tote bag + lip gloss + lip tint key tag with charms & beads</p>
+    </div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="hero-slide">
+    <img src="images/add3.png" alt="LIWA Star Charm" />
+    <div class="slide-overlay"></div>
+    <div class="slide-caption">
+        <span class="slide-tag">ACCESSORIES 🌸</span>
+        <h2>LIWA Star Charm & Beads</h2>
+        <p>Cute pastel charms to style your bag or keys — uniquely you</p>
+    </div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="hero-slide">
+    <img src="images/add4.png" alt="LIWA Key Tag" />
+    <div class="slide-overlay"></div>
+    <div class="slide-caption">
+        <span class="slide-tag">KEY TAG 💕</span>
+        <h2>LIWA Star Key Tag</h2>
+        <p>Our signature gold star key tag — the perfect gift for your bestie</p>
+    </div>
+</div>
+
+            <!-- LEFT / RIGHT ARROWS -->
+            <button class="slide-arrow slide-prev" id="slidePrev">&#10094;</button>
+            <button class="slide-arrow slide-next" id="slideNext">&#10095;</button>
+
+            <!-- DOT NAVIGATION -->
+            <div class="slide-dots">
+                <button class="slide-dot active" data-slide="0"></button>
+                <button class="slide-dot" data-slide="1"></button>
+                <button class="slide-dot" data-slide="2"></button>
+                <button class="slide-dot" data-slide="3"></button>
+                <button class="slide-dot" data-slide="4"></button>
+            </div>
+
+            <!-- PROGRESS BAR (auto-play timer) -->
+            <div class="slide-progress">
+                <div class="slide-progress-bar" id="slideProgressBar"></div>
+            </div>
+
+        </div>
+
+        <!-- Shop Now button sitting on top of slideshow -->
+        <div class="hero-cta-overlay">
+            <button class="btn-primary shop-now-btn">Shop Now →</button>
+        </div>
+
+    </section>
+
+
+    <!-- ─── PRODUCTS ─── -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>🌸 must-have picks 🌸</h2>
+                <p>your daily dose of chic & confidence</p>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ─── MISSION & VISION ─── -->
+    <section class="mission-vision" id="mission">
+        <div class="container mission-container">
+            <div class="mission-card">
+                <i class="fas fa-star-of-life"></i>
+                <h3>our mission</h3>
+                <p>To create stylish, affordable, and confidence-boosting products that celebrate every girl's unique beauty in Fiji.</p>
+            </div>
+            <div class="vision-card">
+                <i class="fas fa-crown"></i>
+                <h3>our vision</h3>
+                <p>Define what it means to be chic and girly in Fiji — becoming the coolest, most stylish brand in the market.</p>
+            </div>
+            <div class="values-card">
+                <i class="fas fa-heart"></i>
+                <h3>what LIWA represents</h3>
+                <p>Soft, girly, aesthetic & full of personality. From everyday essentials to charming accessories, we make every moment special.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── LIP GLOSS HIGHLIGHT ─── -->
+    <div class="gloss-highlight">
+        <div class="gloss-inner">
+            <div class="gloss-text">
+                <h4>💋 LIWA Lip Gloss Magic</h4>
+                <p>Made with Versagel base, coconut oil, lip-safe mica & yummy vanilla/strawberry/mixed berry flavor oils. Hydrating, glossy & totally Fijian-girl approved.</p>
+                <small>✨ clean, lightweight & irresistible shine ✨</small>
+            </div>
+            <div class="gloss-icon">
+                <img src="images/LIWALIPGLOSS.png" alt="LIWA Lip Gloss" class="gloss-product-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── BUNDLE TEASER ─── -->
+    <div class="bundle-teaser">
+        <div class="bundle-card">
+            <span class="bundle-badge">best seller</span>
+            <img src="images/TOTESET.png" alt="LIWA Tote Set" class="bundle-product-img">
+            <h3>🎀 LIWA Everyday Chic Tote Set 🎀</h3>
+            <p>Customizable printed tote + <strong>lip gloss + lip tint key tag</strong> (charms + beads included). Perfect for school, beach, or gifting your bestie. Every bag is unique!</p>
+            <div class="bundle-price">$20 FJD <span class="old-price">$32</span></div>
+            <button class="btn-outline-pink" data-bundle-add>add bundle to cart</button>
+        </div>
+    </div>
+
+    <!-- ─── CART DRAWER ─── -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> your bag</h3>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items-list" id="cartItemsList">
+            <div class="empty-cart-msg">✨ your bag is empty, cutie. add some chic! ✨</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">total: <span id="cartTotalPrice">$0.00</span> FJD</div>
+            <button class="checkout-btn" id="checkoutBtn">checkout →</button>
+        </div>
+    </div>
+
+    <!-- ─── FOOTER ─── -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-logo">LIWA 💕 Everyday Chic</div>
+            <p>© 2026 LIWA – Fiji's girliest brand. Affordable. Adorable. Uniquely You.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/YOUR_USERNAME" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@YOUR_USERNAME" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/people/Liwa-Everyday-Chic/61589125471487/" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <small>#EverydayChic | #LIWAGirls</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
